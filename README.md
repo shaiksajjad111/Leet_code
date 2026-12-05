@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/shaiksajjad111/Leet_code/tree/master/0189-rotate-array) |
 | [0228-summary-ranges](https://github.com/shaiksajjad111/Leet_code/tree/master/0228-summary-ranges) |
 | [0322-coin-change](https://github.com/shaiksajjad111/Leet_code/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/shaiksajjad111/Leet_code/tree/master/0416-partition-equal-subset-sum) |
 | [0747-min-cost-climbing-stairs](https://github.com/shaiksajjad111/Leet_code/tree/master/0747-min-cost-climbing-stairs) |
 | [0948-sort-an-array](https://github.com/shaiksajjad111/Leet_code/tree/master/0948-sort-an-array) |
 | [0999-regions-cut-by-slashes](https://github.com/shaiksajjad111/Leet_code/tree/master/0999-regions-cut-by-slashes) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shaiksajjad111/Leet_code/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0322-coin-change](https://github.com/shaiksajjad111/Leet_code/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/shaiksajjad111/Leet_code/tree/master/0392-is-subsequence) |
+| [0416-partition-equal-subset-sum](https://github.com/shaiksajjad111/Leet_code/tree/master/0416-partition-equal-subset-sum) |
 | [0747-min-cost-climbing-stairs](https://github.com/shaiksajjad111/Leet_code/tree/master/0747-min-cost-climbing-stairs) |
 | [1013-fibonacci-number](https://github.com/shaiksajjad111/Leet_code/tree/master/1013-fibonacci-number) |
 | [1250-longest-common-subsequence](https://github.com/shaiksajjad111/Leet_code/tree/master/1250-longest-common-subsequence) |
@@ -202,8 +204,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/shaiksajjad111/Leet_code/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/shaiksajjad111/Leet_code/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/shaiksajjad111/Leet_code/tree/master/0322-coin-change) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/shaiksajjad111/Leet_code/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
