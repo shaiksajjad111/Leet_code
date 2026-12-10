@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/shaiksajjad111/Leet_code/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shaiksajjad111/Leet_code/tree/master/0189-rotate-array) |
 | [0228-summary-ranges](https://github.com/shaiksajjad111/Leet_code/tree/master/0228-summary-ranges) |
+| [0300-longest-increasing-subsequence](https://github.com/shaiksajjad111/Leet_code/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/shaiksajjad111/Leet_code/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/shaiksajjad111/Leet_code/tree/master/0416-partition-equal-subset-sum) |
 | [0747-min-cost-climbing-stairs](https://github.com/shaiksajjad111/Leet_code/tree/master/0747-min-cost-climbing-stairs) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/shaiksajjad111/Leet_code/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/shaiksajjad111/Leet_code/tree/master/0070-climbing-stairs) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shaiksajjad111/Leet_code/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/shaiksajjad111/Leet_code/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/shaiksajjad111/Leet_code/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/shaiksajjad111/Leet_code/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/shaiksajjad111/Leet_code/tree/master/0416-partition-equal-subset-sum) |
@@ -219,4 +221,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shaiksajjad111/Leet_code/tree/master/0003-longest-substring-without-repeating-characters) |
+## Binary Search
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/shaiksajjad111/Leet_code/tree/master/0300-longest-increasing-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/shaiksajjad111/Leet_code/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
